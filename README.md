@@ -43,7 +43,7 @@ Welcome to the mono-repo of DOTE 6635 (Spring 2027 Offering): AI for Business Re
 ### 🧭 Course Themes
 
 - 🔬 **AI for Research**: Train your mindset to embrace AI agents as your intelligent and powerful RAs, build your own agentic workflow for research, and keep improving it throughout the semester.
-- 🧱 **Foundational Technologies**: Machine learning, deep learning, causal machine learning, large language models (LLMs), agentic AI, and auto research.
+- 🧱 **Foundational Technologies**: Gain a fundamental understanding of ML/AI concepts and methods relevant to business research. Topics include machine learning, deep learning, causal machine learning, large language models (LLMs), agentic AI, and auto research.
 - 🔍 **Two Applications in Depth**: Estimation and inference with AI-generated data, and agentic simulation.
 - 🎓 **Teaching in the Age of AI**: How AI changes teaching in business schools, and why teaching may become more important in the future academic job market.
 
