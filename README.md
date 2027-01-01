@@ -126,8 +126,8 @@ Each assignment is due two weeks after its distribution date.
 |:--:|:-:|:---:|:--:|
 |1.15|11:59pm|[Group Sign-up](https://docs.google.com/spreadsheets/d/1-htDzQv5GLy-ai-mxsbG-ZzVk63HOMwatYrtrH_B1Ds/edit?gid=0#gid=0)|Each group has at most two students.|
 |1.15|11:59pm|[Paper Refereeing Sign-up](https://docs.google.com/spreadsheets/d/1-htDzQv5GLy-ai-mxsbG-ZzVk63HOMwatYrtrH_B1Ds/edit?gid=101#gid=101)|Choose your presentation date (Sessions 3-12).|
-|TBA|TBA|[Paper Selection for Refereeing](https://docs.google.com/spreadsheets/d/1-htDzQv5GLy-ai-mxsbG-ZzVk63HOMwatYrtrH_B1Ds/edit?gid=101#gid=101)|Choose your paper and enter it on the Google Sheet.|
 |1.22|7:00pm-9:00pm|Python and Machine Learning Tutorial|Given by Zhengyun Yu on Zoom|
+|1.22|11:59pm|[Paper Selection for Refereeing](https://docs.google.com/spreadsheets/d/1-htDzQv5GLy-ai-mxsbG-ZzVk63HOMwatYrtrH_B1Ds/edit?gid=101#gid=101)|Choose your paper and enter it on the Google Sheet.|
 |1.29|7:00pm-9:00pm|[PyTorch](https://pytorch.org/docs/stable/nn.html), [DOT HPC Server](https://github.com/cuhk-fba-server/DOT-server-guide), and Deep Learning Tutorial|Given by Zhengyun Yu on Zoom|
 |3.23|Session 9|Final Project Proposal|1-page maximum|
 |4.20|Session 13|Final Project Presentation|Present in class and exchange feedback.|
