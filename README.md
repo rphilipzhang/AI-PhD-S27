@@ -73,10 +73,10 @@ The two tutorials will be held on Zoom:
 
 ### 🛠️ Course Resources
 
-Most of the code in this course will be distributed through the [Google CoLab](https://colab.research.google.com/) cloud computing environment to avoid the incompatibility and version control issues on your local individual computer. On the other hand, you can always download the Jupyter Notebook from CoLab and run it on your own computer using a coding agent.
+The code in this course will be distributed through this repository. Please clone or fork the repository, and run (and understand) the code on your own computer using a coding agent.
 
 - 📚 **Literature References** discussed in the slides: *TBA*
-- 📓 **CoLab** files of this course: *TBA*
+- 💻 **Code** of this course: see the [Demo](Demo) folder
 - 📊 [**Google Sheet**](https://docs.google.com/spreadsheets/d/1-htDzQv5GLy-ai-mxsbG-ZzVk63HOMwatYrtrH_B1Ds/edit?usp=sharing) to sign up for groups and paper refereeing, and to submit the links to your assignments and final project
 - 📑 **Papers** for the refereeing presentations: *TBA*
 - 🖥️ The HPC Server compute resource of the CUHK DOT Department can be found [here](https://github.com/cuhk-fba-server/DOT-server-guide).
@@ -156,6 +156,6 @@ The detailed schedule will be updated session by session as the semester progres
 ### 📚 Session 1. Course Introduction and Agentic Workflow for Research (Jan/12/2027)
 - 🔑 **Keywords**: *TBA*
 - 📊 **Slides**: *Available soon.*
-- 💻 **CoLab Notebook Demos**: *Available soon.*
+- 💻 **Code Demos**: *Available soon.*
 - ✍️ **Assignment**: *TBA*
 - 📚 **References**: *TBA*
