@@ -8,9 +8,9 @@
 
 </div>
 
-> 🚧 **This repository is being prepared for the Spring 2027 offering.** Items marked *TBA* will be updated before the semester starts. Please refer to the [Spring 2026 repository](https://github.com/rphilipzhang/AI-PhD-S26) for the most recent complete course materials.
+> 🚧 **This repository is being prepared for the Spring 2027 offering.** Items marked *TBA* will be updated soon. Please refer to the [Spring 2026 repository](https://github.com/rphilipzhang/AI-PhD-S26) for the most recent complete course materials.
 
-- 📚 **Scribed Lecture Notes**: *Available soon.*
+- 📄 [**Syllabus**](AI-PhD-Syllabus-S2027.pdf)
 - 🎥 **Video Recording**: *Available soon.*
 
 ## 👥 Teaching Team
@@ -19,7 +19,7 @@
 |------|----------------|
 | **Instructor** | [Renyu (Philip) Zhang](https://rphilipzhang.github.io/rphilipzhang/index.html)<br>Professor, Department of Decisions, Operations and Technology, CUHK Business School <br>📧 philipzhang@cuhk.edu.hk<br>📍 @922 Cheng Yu Tung Building |
 | **Teaching Assistant** | Yaoling Wang<br>Full-time TA, Department of Decisions, Operations and Technology, CUHK Business School<br>📧 yaolingwang@cuhk.edu.hk |
-| **Tutorial Instructor** | *TBA* |
+| **Tutorial Instructor** | Zhengyun Yu |
 
 
 ## 📚 Basic Information
@@ -40,13 +40,36 @@ Welcome to the mono-repo of DOTE 6635 (Spring 2027 Offering): AI for Business Re
 - 💡 Explore applications of AI/ML in business research over the past decade.
 - 🚀 Discover and nurture the taste of cutting-edge AI/ML technologies and their potential in your research domain.
 
-**Syllabus**: *Available soon.*
+### 🧭 Course Themes
+
+- 🔬 **AI for Research**: Build your own agentic workflow for research and keep improving it throughout the semester.
+- 🧱 **Foundational Technologies**: Machine learning, deep learning, causal machine learning, large language models (LLMs), agentic AI, and auto research.
+- 🔍 **Two Applications in Depth**: Estimation and inference with AI-generated data, and agentic simulation.
+- 🎓 **Teaching in the Age of AI**: How AI changes teaching in business schools, and why teaching may become more important in the future academic job market.
+
+[Download Syllabus](AI-PhD-Syllabus-S2027.pdf)
+
+### 🧮 Coursework and Grading
+
+You will work in groups of at most two students.
+
+| Component | Weight | Description |
+|:----------|:------:|:------------|
+| **Class Participation** | 10% | Ask good questions and provide insightful comments in class and in the WeChat group. |
+| **Paper Refereeing** | 30% | Present a paper in class from the perspective of a referee, and assess both its strengths and its weaknesses. |
+| **Assignments** | 30% | Complete 6 assignments (5% each) on AI applications, data replications, and exercises. Share your work in a public GitHub repository and submit the link. |
+| **Final Project** | 30% | Work on a research project of your own choice, present it in class, and exchange feedback with your classmates. |
 
 ### Virtual Access
 Need to join remotely? Use our Zoom link (please seek approval from Philip):
 - 🎥 [Join Meeting](https://cuhk.zoom.us/j/99492447214?pwd=JbbMSt5oPuDGY6j1beeaA3oas4Aj5w.1)
   - Meeting ID: 994 9244 7214
   - Passcode: 811753
+
+The two tutorials will be held on Zoom:
+- 🎥 [Join Tutorial](https://cuhk.zoom.us/j/95547114024?pwd=YSfkeKtO8qFmxmH73AyuKR2S74AcLo.1)
+  - Meeting ID: 955 4711 4024
+  - Passcode: 627602
 
 ### 🛠️ Course Resources
 
@@ -55,8 +78,7 @@ Most of the code in this course will be distributed through the [Google CoLab](h
 - 📚 **Literature References** discussed in the slides: *TBA*
 - 📓 **CoLab** files of this course: *TBA*
 - 📊 **Google Sheet** to sign up for groups and group tasks: *TBA*
-- 📝 **Overleaf template** for scribing the lecture notes: *TBA*
-- 🔬 **Replication projects**: *TBA*
+- 📑 **Papers** for the refereeing presentations: *TBA*
 - 🖥️ The HPC Server compute resource of the CUHK DOT Department can be found [here](https://github.com/cuhk-fba-server/DOT-server-guide).
 
 ### 🗂️ Repository Structure
@@ -66,8 +88,8 @@ Most of the code in this course will be distributed through the [Google CoLab](h
 | [Slides](Slides) | Lecture slides |
 | [Notes](Notes) | Hand-written and AI-generated lecture notes |
 | [Demo](Demo) | In-class demos and code |
-| [Data](Data) | Datasets for demos and problem sets |
-| [Replications](Replications) | Papers for the replication projects |
+| [Data](Data) | Datasets for demos and assignments |
+| [Papers](Papers) | Papers for the refereeing presentations |
 
 If you have any feedback on this course, please directly contact Philip at philipzhang@cuhk.edu.hk and we will try our best to address it.
 
@@ -77,36 +99,38 @@ If you have any feedback on this course, please directly contact Philip at phili
 - **📝 Scribed Notes:** [Spring 2026@CUHK](https://rphilipzhang.github.io/rphilipzhang/Scribed_Notes-AI-PhD-S26.pdf), [Spring 2025@CUHK](https://rphilipzhang.github.io/rphilipzhang/Scribed_Notes-AI-PhD-S25.pdf), [Spring 2024@CUHK](https://github.com/rphilipzhang/AI-PhD-S24/blob/main/Notes/Scribed_Notes-AI-PhD-S24.pdf)
 
 ## 📅 Brief Schedule
-Subject to modifications. All classes start at 9:30am and end at 12:15pm.
-|Session|Date |Location|Topic|Key Words|
-|:-------:|:-------------:|:----:|:----:|:-:|
-|1|1.12|CYT LT4|TBA|TBA|
-|2|1.26|CYT LT5|TBA|TBA|
-|3|2.02|CYT LT5|TBA|TBA|
-|4|2.16|CYT 928|TBA|TBA|
-|5|2.23|CYT LT5|TBA|TBA|
-|6|3.02|CYT LT5|TBA|TBA|
-|7|3.09|CYT LT5|TBA|TBA|
-|8|3.16|CYT LT5|TBA|TBA|
-|9|3.23|CYT LT4|TBA|TBA|
-|10|3.30|CYT LT5|TBA|TBA|
-|11|4.06|CYT LT4|TBA|TBA|
-|12|4.13|CYT LT5|TBA|TBA|
-|13|4.20|CYT LT5|TBA|TBA|
+Subject to modifications. All classes start at 9:30am and end at 12:15pm. The tutorials start at 7:00pm and end at 9:00pm.
+|Session|Date |Location|Topic|
+|:-------:|:-------------:|:----:|:----|
+|1|1.12|CYT LT4|Course Introduction and Agentic Workflow for Research|
+|1.5|1.22|Zoom|Tutorial: Python and Machine Learning|
+|2|1.26|CYT LT5|Foundations (I): Machine Learning and Deep Learning|
+|2.5|1.29|Zoom|Tutorial: PyTorch, HPC, and Deep Learning|
+|3|2.02|CYT LT5|Foundations (II): Causal Machine Learning|
+|4|2.16|CYT 928|Foundations (III): LLM Pre-training|
+|5|2.23|CYT LT5|Foundations (IV): LLM Post-training and Reasoning|
+|6|3.02|CYT LT5|Foundations (V): Agentic AI|
+|7|3.09|CYT LT5|Foundations (VI): Auto Research|
+|8|3.16|CYT LT5|Estimation and Inference with AI-Generated Data (I)|
+|9|3.23|CYT LT4|Estimation and Inference with AI-Generated Data (II)|
+|10|3.30|CYT LT5|Agentic Simulation (I)|
+|11|4.06|CYT LT4|Agentic Simulation (II)|
+|12|4.13|CYT LT5|Teaching in the Age of AI and Course Wrap-up|
+|13|4.20|CYT LT5|Final Project Presentations and Peer Feedback|
 
 ## 📅 Important Dates
 
-All problem sets are due right before class.
+Each assignment is due two weeks after its distribution date.
 
 |Date| Time|Event|Note|
 |:--:|:-:|:---:|:--:|
-|TBA|TBA|Group Sign-up|TBA|
-|TBA|TBA|Python Tutorial|TBA|
-|TBA|TBA|PyTorch and [DOT HPC Server](https://github.com/cuhk-fba-server/DOT-server-guide) Tutorial|TBA|
-|TBA|TBA|Final Project Discussion|TBA|
-|TBA|TBA|Final Project Proposal|TBA|
-|TBA|TBA|Scribed Lecture Notes|TBA|
-|TBA|TBA|Project Paper, Slides, and Code|TBA|
+|1.19|11:59pm|Group Sign-up|Each group has at most two students.|
+|1.19|11:59pm|Paper Refereeing Sign-up|Choose your paper and presentation date.|
+|1.22|7:00pm-9:00pm|Python and Machine Learning Tutorial|Given by Zhengyun Yu on Zoom|
+|1.29|7:00pm-9:00pm|[PyTorch](https://pytorch.org/docs/stable/nn.html), [DOT HPC Server](https://github.com/cuhk-fba-server/DOT-server-guide), and Deep Learning Tutorial|Given by Zhengyun Yu on Zoom|
+|3.23|Session 9|Final Project Proposal|1-page maximum|
+|4.20|Session 13|Final Project Presentation|Present in class and exchange feedback.|
+|TBA|TBA|Final Project Report|Improve your project based on the feedback.|
 
 
 ## 📚 Useful External Resources
@@ -128,9 +152,9 @@ All problem sets are due right before class.
 
 The detailed schedule will be updated session by session as the semester progresses.
 
-### 📚 Session 1. TBA (Jan/12/2027)
+### 📚 Session 1. Course Introduction and Agentic Workflow for Research (Jan/12/2027)
 - 🔑 **Keywords**: *TBA*
 - 📊 **Slides**: *Available soon.*
 - 💻 **CoLab Notebook Demos**: *Available soon.*
-- ✍️ **Homework**: *TBA*
+- ✍️ **Assignment**: *TBA*
 - 📚 **References**: *TBA*

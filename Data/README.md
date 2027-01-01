@@ -1,3 +1,3 @@
 # Data
 
-🚧 Datasets for demos and problem sets will be posted here.
+🚧 Datasets for demos and assignments will be posted here.
