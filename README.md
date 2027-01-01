@@ -9,7 +9,7 @@
 </div>
 
 - 📄 [**Syllabus**](AI-PhD-Syllabus-S2027.pdf)
-- 🎥 **Video Recording**: *Available soon.*
+- 🎥 [**Video Recording**](https://docs.google.com/document/d/1gGeUiKCHWeVA2-55rldhwIQsUofHlvjLqGIPd7NKfaA/edit?usp=sharing) (You need to apply for access)
 
 ## 👥 Teaching Team
 
