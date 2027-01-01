@@ -56,7 +56,7 @@ You will work in groups of at most two students.
 | Component | Weight | Description |
 |:----------|:------:|:------------|
 | **Class Participation** | 10% | Ask good questions and provide insightful comments in class and in the WeChat group. |
-| **Paper Refereeing** | 30% | Present a paper in class from the perspective of a referee, and assess both its strengths and its weaknesses. |
+| **Paper Refereeing** | 30% | Write a referee report on a paper and present it in class as a referee. Share your report, slides, and code (if any) with the class at least two days in advance. Read the paper and the referee report before class when other groups present. |
 | **Assignments** | 30% | Complete about 6 assignments (about 5% each) on AI applications, data replications, and other hands-on exercises. Share your work in a public GitHub repository and submit the link. |
 | **Final Project** | 30% | Work on a research project of your own choice, present it in class, exchange feedback with your classmates, and submit a GitHub repository. |
 
