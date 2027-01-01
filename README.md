@@ -19,7 +19,7 @@
 |------|----------------|
 | **Instructor** | [Renyu (Philip) Zhang](https://rphilipzhang.github.io/rphilipzhang/index.html)<br>Professor, Department of Decisions, Operations and Technology, CUHK Business School <br>📧 philipzhang@cuhk.edu.hk<br>📍 @922 Cheng Yu Tung Building |
 | **Teaching Assistant** | Yaoling Wang<br>Full-time TA, Department of Decisions, Operations and Technology, CUHK Business School<br>📧 yaolingwang@cuhk.edu.hk |
-| **Tutorial Instructor** | Zhengyun Yu |
+| **Tutorial Instructor** | Zhengyun Yu<br>PhD Student, Department of Decisions, Operations and Technology, CUHK Business School<br>📧 zhengyun.yu@link.cuhk.edu.hk |
 
 
 ## 📚 Basic Information
