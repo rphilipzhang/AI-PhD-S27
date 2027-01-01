@@ -56,7 +56,7 @@ You will work in groups of at most two students.
 | Component | Weight | Description |
 |:----------|:------:|:------------|
 | **Class Participation** | 10% | Ask good questions and provide insightful comments in class and in the WeChat group. |
-| **Paper Refereeing** | 30% | Write a referee report on a paper and present it in class as a referee. Share your report, slides, and code (if any) with the class at least two days in advance. Read the paper and the referee report before class when other groups present. |
+| **Paper Refereeing** | 30% | Write a referee report on a paper and present it in class as a referee. Share your report, slides, and code (if any) with the class on the Google Sheet at least two days in advance. Read the paper and the referee report before class when other groups present. |
 | **Assignments** | 30% | Complete about 6 assignments (about 5% each) on AI applications, data replications, and other hands-on exercises. Share your work in a public GitHub repository and submit the link. |
 | **Final Project** | 30% | Work on a research project of your own choice, present it in class, exchange feedback with your classmates, and submit a GitHub repository. |
 
@@ -81,7 +81,7 @@ The code in this course will be distributed through this repository. Please clon
 
 - 📚 **Literature References** discussed in the slides: *TBA*
 - 💻 **Code** of this course: see the [Demo](Demo) folder
-- 📊 [**Google Sheet**](https://docs.google.com/spreadsheets/d/1-htDzQv5GLy-ai-mxsbG-ZzVk63HOMwatYrtrH_B1Ds/edit?usp=sharing) to sign up for groups and paper refereeing, and to submit the links to your assignments and final project
+- 📊 [**Google Sheet**](https://docs.google.com/spreadsheets/d/1-htDzQv5GLy-ai-mxsbG-ZzVk63HOMwatYrtrH_B1Ds/edit?usp=sharing) to sign up for groups and paper refereeing, and to submit the links to your referee materials, assignments, and final project
 - 📑 **Papers** for the refereeing presentations: *TBA*
 - 🖥️ The HPC Server compute resource of the CUHK DOT Department can be found [here](https://github.com/cuhk-fba-server/DOT-server-guide).
 
@@ -124,7 +124,7 @@ Subject to modifications. All classes start at 9:30am and end at 12:15pm. The tu
 
 ## 📅 Important Dates
 
-Each assignment is due two weeks after its distribution date.
+Each assignment is due two weeks after its distribution date. Referee reports, slides, and code (if any) are due at least two days before each presentation.
 
 |Date| Time|Event|Note|
 |:--:|:-:|:---:|:--:|
