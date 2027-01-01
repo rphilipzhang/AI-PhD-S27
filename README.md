@@ -43,7 +43,10 @@ Welcome to the mono-repo of DOTE 6635 (Spring 2027 Offering): AI for Business Re
 **Syllabus**: *Available soon.*
 
 ### Virtual Access
-Need to join remotely? The Zoom link will be announced later (please seek approval from Philip).
+Need to join remotely? Use our Zoom link (please seek approval from Philip):
+- 🎥 [Join Meeting](https://cuhk.zoom.us/j/99492447214?pwd=JbbMSt5oPuDGY6j1beeaA3oas4Aj5w.1)
+  - Meeting ID: 994 9244 7214
+  - Passcode: 811753
 
 ### 🛠️ Course Resources
 
