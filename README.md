@@ -57,7 +57,7 @@ You will work in groups of at most two students.
 |:----------|:------:|:------------|
 | **Class Participation** | 10% | Ask good questions and provide insightful comments in class and in the WeChat group. |
 | **Paper Refereeing** | 30% | Present a paper in class from the perspective of a referee, and assess both its strengths and its weaknesses. |
-| **Assignments** | 30% | Complete 6 assignments (5% each) on AI applications, data replications, and other hands-on exercises. Share your work in a public GitHub repository and submit the link. |
+| **Assignments** | 30% | Complete about 6 assignments (about 5% each) on AI applications, data replications, and other hands-on exercises. Share your work in a public GitHub repository and submit the link. |
 | **Final Project** | 30% | Work on a research project of your own choice, present it in class, and exchange feedback with your classmates. |
 
 ### Virtual Access
