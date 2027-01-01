@@ -73,7 +73,7 @@ The two tutorials will be held on Zoom:
 
 ### 🛠️ Course Resources
 
-Most of the code in this course will be distributed through the [Google CoLab](https://colab.research.google.com/) cloud computing environment to avoid the incompatibility and version control issues on your local individual computer. On the other hand, you can always download the Jupyter Notebook from CoLab and run it on your own computer.
+Most of the code in this course will be distributed through the [Google CoLab](https://colab.research.google.com/) cloud computing environment to avoid the incompatibility and version control issues on your local individual computer. On the other hand, you can always download the Jupyter Notebook from CoLab and run it on your own computer using a coding agent.
 
 - 📚 **Literature References** discussed in the slides: *TBA*
 - 📓 **CoLab** files of this course: *TBA*
