@@ -8,8 +8,6 @@
 
 </div>
 
-> 🚧 **This repository is being prepared for the Spring 2027 offering.** Items marked *TBA* will be updated soon. Please refer to the [Spring 2026 repository](https://github.com/rphilipzhang/AI-PhD-S26) for the most recent complete course materials.
-
 - 📄 [**Syllabus**](AI-PhD-Syllabus-S2027.pdf)
 - 🎥 **Video Recording**: *Available soon.*
 
