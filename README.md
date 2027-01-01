@@ -130,7 +130,7 @@ Each assignment is due two weeks after its distribution date.
 |1.29|7:00pm-9:00pm|[PyTorch](https://pytorch.org/docs/stable/nn.html), [DOT HPC Server](https://github.com/cuhk-fba-server/DOT-server-guide), and Deep Learning Tutorial|Given by Zhengyun Yu on Zoom|
 |3.23|Session 9|Final Project Proposal|1-page maximum|
 |4.20|Session 13|Final Project Presentation|Present in class and exchange feedback.|
-|TBA|TBA|Final Project Report (Optional)|Improve your project based on the feedback.|
+|TBA|TBA|Final Project Report (Optional)|A competitive report will earn you a bonus.|
 
 
 ## 📚 Useful External Resources
