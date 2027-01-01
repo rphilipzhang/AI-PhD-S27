@@ -51,7 +51,7 @@ Welcome to the mono-repo of DOTE 6635 (Spring 2027 Offering): AI for Business Re
 
 ### 🧮 Coursework and Grading
 
-You will work in groups of at most two students.
+You will work in groups of at most two students. You will receive the same grade as your group mate for paper refereeing, assignments, and the final project, unless the mutual evaluation at the end of the course shows clearly unequal contributions.
 
 | Component | Weight | Description |
 |:----------|:------:|:------------|
