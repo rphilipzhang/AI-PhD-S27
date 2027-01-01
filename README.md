@@ -34,11 +34,11 @@
 
 Welcome to the mono-repo of DOTE 6635 (Spring 2027 Offering): AI for Business Research at CUHK Business School!
 
-### 🎯 Learning Objectives:
+### 🎯 Learning Objectives
 
 - 🧠 Gain fundamental understanding of AI/ML concepts and methods relevant to business research.
 - 💡 Explore applications of AI/ML in business research over the past decade.
-- 🚀 Discover and nurture the taste of cutting-edge AI/ML technologies and their potential in your research domain.
+- 🚀 Discover and nurture a taste for cutting-edge AI/ML technologies and their potential in your research domain.
 
 ### 🧭 Course Themes
 
@@ -77,7 +77,7 @@ Most of the code in this course will be distributed through the [Google CoLab](h
 
 - 📚 **Literature References** discussed in the slides: *TBA*
 - 📓 **CoLab** files of this course: *TBA*
-- 📊 [**Google Sheet**](https://docs.google.com/spreadsheets/d/1-htDzQv5GLy-ai-mxsbG-ZzVk63HOMwatYrtrH_B1Ds/edit?usp=sharing) to sign up for groups and group tasks
+- 📊 [**Google Sheet**](https://docs.google.com/spreadsheets/d/1-htDzQv5GLy-ai-mxsbG-ZzVk63HOMwatYrtrH_B1Ds/edit?usp=sharing) to sign up for groups and paper refereeing, and to submit the links to your assignments and final project
 - 📑 **Papers** for the refereeing presentations: *TBA*
 - 🖥️ The HPC Server compute resource of the CUHK DOT Department can be found [here](https://github.com/cuhk-fba-server/DOT-server-guide).
 
@@ -141,7 +141,7 @@ Each assignment is due two weeks after its distribution date.
 
 - 🎓 **Courses**:
   - **Foundations**: [ML Intro by Andrew Ng](https://www.coursera.org/specializations/machine-learning-introduction), [DL Intro by Andrew Ng](https://www.coursera.org/specializations/deep-learning), [Generative AI by Andrew Ng](https://www.deeplearning.ai/short-courses/), [Introduction to Causal Inference by Brady Neal](https://www.bradyneal.com/causal-inference-course)
-  - **Advanced Technologies**: [NLP (CS224N) by Chris Manning](https://web.stanford.edu/class/cs224n/), [CV (CS231N) by Fei-Fei Li](http://cs231n.stanford.edu/), [Deep Unsupervised Learning by Pieter Abbeel](https://sites.google.com/view/berkeley-cs294-158-sp24/home), [DL Theory by Matus Telgarsky](https://mjt.cs.illinois.edu/courses/dlt-f22/), [LLM by Danqi Chen](https://www.cs.princeton.edu/courses/archive/fall22/cos597G/), [LLM from Scratch (CS336) by Tatsunori Hashimoto and Persy Liang](https://stanford-cs336.github.io/spring2025/), [Efficient Deep Learning Computing by Song Han](https://hanlab.mit.edu/courses/2024-fall-65940), [Deep Generative Models by Kaiming He](https://mit-6s978.github.io/), [LLM Agents by Dawn Song](https://llmagents-learning.org/f24), [Advanced LLM Agents by Dawn Song](https://llmagents-learning.org/sp25), [Agentic AI by Dawn Song](https://agenticai-learning.org/f25), [Agentic AI by Andrew Ng](https://learn.deeplearning.ai/courses/agentic-ai/information), [Data, Learning, and Algorithms by Tengyuan Liang](https://tyliang.github.io/courses/dla/), [Deep Reinforcement Learning (CS224R) by Chelsea Finn](https://cs224r.stanford.edu/), [Reinforcement Learning (CS234) by Emma Brunskill](https://web.stanford.edu/class/cs234/index.html), [Deep Reinforcement Learning (CS285) by Sergey Levine](https://rail.eecs.berkeley.edu/deeprlcourse/), [Hands-on DRL by Weinan Zhang, Jian Shen, and Yu Yong (in Chinese)](https://hrl.boyuai.com/), [Understanding LLM: Foundations and Safety by Dawn Song](https://rdi.berkeley.edu/understanding_llms/s24), [LM Inference by Graham Neubig and Amanda Bertsch](https://phontron.com/class/lminference-fall2025/)
+  - **Advanced Technologies**: [NLP (CS224N) by Chris Manning](https://web.stanford.edu/class/cs224n/), [CV (CS231N) by Fei-Fei Li](http://cs231n.stanford.edu/), [Deep Unsupervised Learning by Pieter Abbeel](https://sites.google.com/view/berkeley-cs294-158-sp24/home), [DL Theory by Matus Telgarsky](https://mjt.cs.illinois.edu/courses/dlt-f22/), [LLM by Danqi Chen](https://www.cs.princeton.edu/courses/archive/fall22/cos597G/), [LLM from Scratch (CS336) by Tatsunori Hashimoto and Percy Liang](https://stanford-cs336.github.io/spring2025/), [Efficient Deep Learning Computing by Song Han](https://hanlab.mit.edu/courses/2024-fall-65940), [Deep Generative Models by Kaiming He](https://mit-6s978.github.io/), [LLM Agents by Dawn Song](https://llmagents-learning.org/f24), [Advanced LLM Agents by Dawn Song](https://llmagents-learning.org/sp25), [Agentic AI by Dawn Song](https://agenticai-learning.org/f25), [Agentic AI by Andrew Ng](https://learn.deeplearning.ai/courses/agentic-ai/information), [Data, Learning, and Algorithms by Tengyuan Liang](https://tyliang.github.io/courses/dla/), [Deep Reinforcement Learning (CS224R) by Chelsea Finn](https://cs224r.stanford.edu/), [Reinforcement Learning (CS234) by Emma Brunskill](https://web.stanford.edu/class/cs234/index.html), [Deep Reinforcement Learning (CS285) by Sergey Levine](https://rail.eecs.berkeley.edu/deeprlcourse/), [Hands-on DRL by Weinan Zhang, Jian Shen, and Yong Yu (in Chinese)](https://hrl.boyuai.com/), [Understanding LLM: Foundations and Safety by Dawn Song](https://rdi.berkeley.edu/understanding_llms/s24), [LM Inference by Graham Neubig and Amanda Bertsch](https://phontron.com/class/lminference-fall2025/)
   - **Biz/Econ Applications of AI**: [Machine Learning and Big Data by Melissa Dell and Matthew Harding](https://www.aeaweb.org/conference/cont-ed/2023-webcasts), [Digital Economics and the Economics of AI by Martin Beraja, Chiara Farronato, Avi Goldfarb, and Catherine Tucker](https://www.aeaweb.org/content/file?id=19707), [Generative AI and Causal Inference with Texts](https://dashing-cormorant-358.notion.site/QST-IS-911-Generative-AI-and-Causal-Inference-with-Text-454d1f068a7f46ac9bb29c584a8ced3b), [NLP for Computational Social Science by Diyi Yang](https://web.stanford.edu/class/cs224c/)
 
 - 💡 **Tutorials and Blogs**:
