@@ -58,7 +58,7 @@ You will work in groups of at most two students.
 | **Class Participation** | 10% | Ask good questions and provide insightful comments in class and in the WeChat group. |
 | **Paper Refereeing** | 30% | Present a paper in class from the perspective of a referee, and assess both its strengths and its weaknesses. |
 | **Assignments** | 30% | Complete about 6 assignments (about 5% each) on AI applications, data replications, and other hands-on exercises. Share your work in a public GitHub repository and submit the link. |
-| **Final Project** | 30% | Work on a research project of your own choice, present it in class, and exchange feedback with your classmates. |
+| **Final Project** | 30% | Work on a research project of your own choice, present it in class, exchange feedback with your classmates, and submit a GitHub repository. |
 
 ### Virtual Access
 Need to join remotely? Use our Zoom link (please seek approval from Philip):
@@ -130,6 +130,7 @@ Each assignment is due two weeks after its distribution date.
 |1.29|7:00pm-9:00pm|[PyTorch](https://pytorch.org/docs/stable/nn.html), [DOT HPC Server](https://github.com/cuhk-fba-server/DOT-server-guide), and Deep Learning Tutorial|Given by Zhengyun Yu on Zoom|
 |3.23|Session 9|Final Project Proposal|1-page maximum|
 |4.20|Session 13|Final Project Presentation|Present in class and exchange feedback.|
+|TBA|TBA|[Final Project GitHub Repository (Required)](https://docs.google.com/spreadsheets/d/1-htDzQv5GLy-ai-mxsbG-ZzVk63HOMwatYrtrH_B1Ds/edit?gid=103#gid=103)|Submit the link on the Google Sheet.|
 |TBA|TBA|Final Project Report (Optional)|A competitive report will earn you a bonus.|
 
 
