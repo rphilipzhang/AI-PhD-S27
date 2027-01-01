@@ -17,16 +17,17 @@
 
 | Role | Name & Contact |
 |------|----------------|
-| **Instructor** | [Renyu (Philip) Zhang](https://rphilipzhang.github.io/rphilipzhang/index.html)<br>Professor, Department of Decisions, Operations and Technology, CUHK Business School <br>📧 philipzhang@cuhk.edu.hk<br>📍 @911 Cheng Yu Tung Building |
-| **Teaching Assistant** | *TBA* |
+| **Instructor** | [Renyu (Philip) Zhang](https://rphilipzhang.github.io/rphilipzhang/index.html)<br>Professor, Department of Decisions, Operations and Technology, CUHK Business School <br>📧 philipzhang@cuhk.edu.hk<br>📍 @922 Cheng Yu Tung Building |
+| **Teaching Assistant** | Yaoling Wang<br>Full-time TA, Department of Decisions, Operations and Technology, CUHK Business School<br>📧 yaolingwang@cuhk.edu.hk |
 | **Tutorial Instructor** | *TBA* |
 
 
 ## 📚 Basic Information
 
 - 🌐 Website: https://github.com/rphilipzhang/AI-PhD-S27
-- ⏰ Time: *TBA*
-- 📍 Location: *TBA*
+- ⏰ Time: Tuesday, 9:30am-12:15pm (Jan 12 - Apr 20, 2027)
+  - *Excluding: Jan 19 (No Class), Feb 9 (Chinese New Year)*
+- 📍 Location: Cheng Yu Tung Building (CYT) **LT5**, except for CYT **LT4** (Jan 12, Mar 23, and Apr 6) and CYT **928** (Feb 16)
 
 
 ## About
@@ -73,22 +74,22 @@ If you have any feedback on this course, please directly contact Philip at phili
 - **📝 Scribed Notes:** [Spring 2026@CUHK](https://rphilipzhang.github.io/rphilipzhang/Scribed_Notes-AI-PhD-S26.pdf), [Spring 2025@CUHK](https://rphilipzhang.github.io/rphilipzhang/Scribed_Notes-AI-PhD-S25.pdf), [Spring 2024@CUHK](https://github.com/rphilipzhang/AI-PhD-S24/blob/main/Notes/Scribed_Notes-AI-PhD-S24.pdf)
 
 ## 📅 Brief Schedule
-Subject to modifications.
-|Session|Date |Topic|Key Words|
-|:-------:|:-------------:|:----:|:-:|
-|1|TBA|TBA|TBA|
-|2|TBA|TBA|TBA|
-|3|TBA|TBA|TBA|
-|4|TBA|TBA|TBA|
-|5|TBA|TBA|TBA|
-|6|TBA|TBA|TBA|
-|7|TBA|TBA|TBA|
-|8|TBA|TBA|TBA|
-|9|TBA|TBA|TBA|
-|10|TBA|TBA|TBA|
-|11|TBA|TBA|TBA|
-|12|TBA|TBA|TBA|
-|13|TBA|TBA|TBA|
+Subject to modifications. All classes start at 9:30am and end at 12:15pm.
+|Session|Date |Location|Topic|Key Words|
+|:-------:|:-------------:|:----:|:----:|:-:|
+|1|1.12|CYT LT4|TBA|TBA|
+|2|1.26|CYT LT5|TBA|TBA|
+|3|2.02|CYT LT5|TBA|TBA|
+|4|2.16|CYT 928|TBA|TBA|
+|5|2.23|CYT LT5|TBA|TBA|
+|6|3.02|CYT LT5|TBA|TBA|
+|7|3.09|CYT LT5|TBA|TBA|
+|8|3.16|CYT LT5|TBA|TBA|
+|9|3.23|CYT LT4|TBA|TBA|
+|10|3.30|CYT LT5|TBA|TBA|
+|11|4.06|CYT LT4|TBA|TBA|
+|12|4.13|CYT LT5|TBA|TBA|
+|13|4.20|CYT LT5|TBA|TBA|
 
 ## 📅 Important Dates
 
@@ -124,7 +125,7 @@ All problem sets are due right before class.
 
 The detailed schedule will be updated session by session as the semester progresses.
 
-### 📚 Session 1. TBA
+### 📚 Session 1. TBA (Jan/12/2027)
 - 🔑 **Keywords**: *TBA*
 - 📊 **Slides**: *Available soon.*
 - 💻 **CoLab Notebook Demos**: *Available soon.*
