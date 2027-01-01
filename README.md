@@ -131,7 +131,7 @@ Each assignment is due two weeks after its distribution date. Referee reports, s
 |1.22|7:00pm-9:00pm|Python and Machine Learning Tutorial|Given by Zhengyun Yu on Zoom|
 |1.22|11:59pm|[Paper Selection for Refereeing](https://docs.google.com/spreadsheets/d/1-htDzQv5GLy-ai-mxsbG-ZzVk63HOMwatYrtrH_B1Ds/edit?gid=101#gid=101)|Choose your paper and enter it on the Google Sheet.|
 |1.29|7:00pm-9:00pm|[PyTorch](https://pytorch.org/docs/stable/nn.html), [CUHK Business School HPC Server](https://github.com/CUHK-Business-School-AI-Hub/ai_hub_HPC_user_guide), and Deep Learning Tutorial|Given by Zhengyun Yu on Zoom|
-|3.23|Session 9|Final Project Proposal|1-page maximum|
+|3.23|Before Session 9|Final Project Proposal|1-page maximum. Email it to Philip and cc Yaoling.|
 |4.20|Session 13|Final Project Presentation|Present in class and exchange feedback.|
 |4.30|11:59pm|[Final Project GitHub Repository (Required)](https://docs.google.com/spreadsheets/d/1-htDzQv5GLy-ai-mxsbG-ZzVk63HOMwatYrtrH_B1Ds/edit?gid=103#gid=103)|Submit the link on the Google Sheet.|
 |4.30|11:59pm|Final Project Report (Optional)|A competitive report will earn you a bonus.|
