@@ -26,7 +26,7 @@
 
 - 🌐 Website: https://github.com/rphilipzhang/AI-PhD-S27
 - ⏰ Time: Tuesday, 9:30am-12:15pm (Jan 12 - Apr 20, 2027)
-  - *Excluding: Jan 19 (No Class), Feb 9 (Chinese New Year)*
+  - *Excluding: Jan 19 (Instructor's Conference Travel), Feb 9 (Chinese New Year)*
 - 📍 Location: Cheng Yu Tung Building (CYT) **LT5**, except for CYT **LT4** (Jan 12, Mar 23, and Apr 6) and CYT **928** (Feb 16)
 
 
