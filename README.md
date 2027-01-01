@@ -60,6 +60,10 @@ You will work in groups of at most two students.
 | **Assignments** | 30% | Complete about 6 assignments (about 5% each) on AI applications, data replications, and other hands-on exercises. Share your work in a public GitHub repository and submit the link. |
 | **Final Project** | 30% | Work on a research project of your own choice, present it in class, exchange feedback with your classmates, and submit a GitHub repository. |
 
+### 🤖 AI Policy
+
+Students are encouraged to use AI freely without acknowledgement. The teaching team may use AI to evaluate your work and provide feedback.
+
 ### Virtual Access
 Need to join remotely? Use our Zoom link (please seek approval from Philip):
 - 🎥 [Join Meeting](https://cuhk.zoom.us/j/99492447214?pwd=JbbMSt5oPuDGY6j1beeaA3oas4Aj5w.1)
